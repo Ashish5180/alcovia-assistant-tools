@@ -105,7 +105,8 @@ Write tests during each implementation phase, not only Phase 6. If running short
 - [x] Document test-only reset and upstream authenticated identity boundary. Do not claim production readiness or hidden test success.
 - [x] Run smoke calls on clean startup: GET /tools, list_students, reschedule, list_sessions, reset, verify baseline.
 - [x] Confirm original data unchanged, generated action log gitignored, no secrets, no node_modules committed. Include lockfile and tests.
-- [ ] Push to own repository; verify link/reviewer access; do not open PR against assignment repo. Send link in reply to assignment email before deadline.
+- [x] Push to own repository (`https://github.com/Ashish5180/alcovia-assistant-tools.git`, no PR against assignment repo) and deploy optional Render demo (`https://alcovia-assistant-tools.onrender.com`, verified `list_students` smoke call).
+- [ ] Verify reviewer access and send repository link in reply to assignment email before deadline.
 
 **Acceptance:** reviewer can clone, install and start with documented command; no external credentials required; repo contains code/tests/data and concise README. Suggested commit: `docs: finalize run instructions and decisions`.
 
