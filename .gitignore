@@ -1,0 +1,9 @@
+node_modules/
+dist/
+coverage/
+actions_log.jsonl
+*.jsonl
+.env
+.env.*
+.DS_Store
+*.zip
